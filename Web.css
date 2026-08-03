@@ -1,0 +1,139 @@
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  text-align: center;
+  padding: 50px;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h1 {
+  color: #333;
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.7);
+}
+
+/* Fact display */
+#fact {
+  margin: 20px;
+  font-size: 1.3em;
+  color: #222;
+  min-height: 60px;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  background: rgba(255,255,255,0.6);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#counter {
+  margin-top: 15px;
+  font-size: 1em;
+  color: #333;
+  background: rgba(255,255,255,0.5);
+  padding: 8px 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 1em;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Individual button colors */
+#resetBtn { background: #f44336; }
+#resetBtn:hover { background: #d32f2f; }
+
+#clearBtn { background: #FF9800; }
+#clearBtn:hover { background: #E65100; }
+
+#saveBtn { background: #2196F3; }
+#saveBtn:hover { background: #1976D2; }
+
+#pauseBtn { background: #9C27B0; }
+#pauseBtn:hover { background: #7B1FA2; }
+
+/* History section styled like sticky notes */
+#history {
+  margin-top: 25px;
+  width: 80%;
+  max-height: 200px;
+  overflow-y: auto;
+  background: rgba(255,255,255,0.3);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+#history h2 {
+  margin: 0 0 15px 0;
+  font-size: 1.2em;
+  color: #333;
+  text-align: center;
+}
+
+#history ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+#history li {
+  background: #fff9c4; /* sticky note yellow */
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 2px 4px 6px rgba(0,0,0,0.15);
+  font-size: 0.95em;
+  color: #333;
+  width: 180px;
+  transform: rotate(-2deg);
+  transition: transform 0.2s ease;
+}
+
+#history li:nth-child(odd) {
+  background: #c8e6c9; /* light green */
+  transform: rotate(2deg);
+}
+
+#history li:hover {
+  transform: scale(1.05) rotate(0deg);
+  box-shadow: 4px 6px 10px rgba(0,0,0,0.2);
+}
